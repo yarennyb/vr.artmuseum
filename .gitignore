@@ -1,0 +1,32 @@
+# Unreal Engine standard gitignore
+Binaries/*
+Intermediate/*
+Saved/*
+DerivedDataCache/*
+
+# User-specific files
+**/Saved/*
+**/Intermediate/*
+**/Binaries/*
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.code-workspace
+
+# Build and crash reports
+CrashReportClient/*
+
+# Packages
+Building/*
+Build/*
+
+# Built data
+*_BuiltData.uasset
+
+# User requested exclusions (resim ve video yoksay)
+*.mp4
+*.png
